@@ -1,13 +1,8 @@
 {
   "mode": "attack",
   "complete": false,
-  "updated": "",
+  "updated": null,
   "targets": [],
   "teams": [],
-  "winner": null,
-  "scoring": {
-    "defense_weight": 50,
-    "attack_weight": 30,
-    "speed_weight": 20
-  }
+  "winner": null
 }
