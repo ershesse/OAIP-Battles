@@ -1,7 +1,7 @@
 {
   "mode": "attack",
   "complete": false,
-  "updated": "2026-12-02T20:31:24.923675+00:00",
+  "updated": "2026-12-02T20:31:44.581713+00:00",
   "targets": [
     {
       "target": "1",
@@ -15,6 +15,27 @@
         "3": 0,
         "4": 0,
         "5": 0
+      },
+      "defense": {
+        "passed": 0,
+        "total": 0,
+        "ratio": 0.0,
+        "held": false
+      },
+      "attackers": []
+    },
+    {
+      "target": "5",
+      "branch": "attack-5",
+      "id": "attack-5-6683960",
+      "commit": "6683960822160ad3dbc0783ba6942c001a425b58",
+      "timestamp": "2026-12-02T20:31:44.581713+00:00",
+      "solution_rev": 0,
+      "attacks_rev": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0
       },
       "defense": {
         "passed": 0,
@@ -162,7 +183,14 @@
       "defense_coverage": 0.0,
       "defense_passed": 0,
       "defense_total": 0,
-      "defense_attempts": [],
+      "defense_attempts": [
+        {
+          "revision": 0,
+          "passed": 0,
+          "total": 0,
+          "ratio": 0.0
+        }
+      ],
       "solution_rev": 0,
       "attack_points": 0,
       "attack_total": 0,

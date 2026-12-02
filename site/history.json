@@ -21,6 +21,28 @@
       },
       "id": "attack-1-6683960",
       "timestamp": "2026-12-02T20:31:24.923675+00:00"
+    },
+    {
+      "mode": "attack",
+      "branch": "attack-5",
+      "commit": "6683960822160ad3dbc0783ba6942c001a425b58",
+      "target": "5",
+      "solution_rev": 0,
+      "attacks_rev": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      },
+      "attackers": [],
+      "defense": {
+        "passed": 0,
+        "total": 0,
+        "ratio": 0.0,
+        "held": false
+      },
+      "id": "attack-5-6683960",
+      "timestamp": "2026-12-02T20:31:44.581713+00:00"
     }
   ]
 }
