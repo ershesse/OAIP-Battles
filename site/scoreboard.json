@@ -1,8 +1,188 @@
 {
   "mode": "attack",
   "complete": false,
-  "updated": null,
-  "targets": [],
-  "teams": [],
-  "winner": null
+  "updated": "2026-12-02T20:31:24.923675+00:00",
+  "targets": [
+    {
+      "target": "1",
+      "branch": "attack-1",
+      "id": "attack-1-6683960",
+      "commit": "6683960822160ad3dbc0783ba6942c001a425b58",
+      "timestamp": "2026-12-02T20:31:24.923675+00:00",
+      "solution_rev": 0,
+      "attacks_rev": {
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "defense": {
+        "passed": 0,
+        "total": 0,
+        "ratio": 0.0,
+        "held": false
+      },
+      "attackers": []
+    }
+  ],
+  "teams": [
+    {
+      "team": "1",
+      "order": 0,
+      "defense": {
+        "passed": 0,
+        "total": 0,
+        "ratio": 0.0,
+        "held": false
+      },
+      "defense_quality": 0.0,
+      "defense_coverage": 0.0,
+      "defense_passed": 0,
+      "defense_total": 0,
+      "defense_attempts": [
+        {
+          "revision": 0,
+          "passed": 0,
+          "total": 0,
+          "ratio": 0.0
+        }
+      ],
+      "solution_rev": 0,
+      "attack_points": 0,
+      "attack_total": 0,
+      "attack_ratio": 0.0,
+      "attack_quality": 0.0,
+      "attack_coverage": 0.0,
+      "attack_attempts": [],
+      "attack_revs": 0,
+      "avg_time": null,
+      "time_per_line": null,
+      "speed_quality": 0.0,
+      "score": 0.0,
+      "defense_points": 0,
+      "total_points": 0
+    },
+    {
+      "team": "2",
+      "order": 1,
+      "defense": {
+        "passed": 0,
+        "total": 0,
+        "ratio": 0.0,
+        "held": false
+      },
+      "defense_quality": 0.0,
+      "defense_coverage": 0.0,
+      "defense_passed": 0,
+      "defense_total": 0,
+      "defense_attempts": [],
+      "solution_rev": 0,
+      "attack_points": 0,
+      "attack_total": 0,
+      "attack_ratio": 0.0,
+      "attack_quality": 0.0,
+      "attack_coverage": 0.0,
+      "attack_attempts": [],
+      "attack_revs": 0,
+      "avg_time": null,
+      "time_per_line": null,
+      "speed_quality": 0.0,
+      "score": 0.0,
+      "defense_points": 0,
+      "total_points": 0
+    },
+    {
+      "team": "3",
+      "order": 2,
+      "defense": {
+        "passed": 0,
+        "total": 0,
+        "ratio": 0.0,
+        "held": false
+      },
+      "defense_quality": 0.0,
+      "defense_coverage": 0.0,
+      "defense_passed": 0,
+      "defense_total": 0,
+      "defense_attempts": [],
+      "solution_rev": 0,
+      "attack_points": 0,
+      "attack_total": 0,
+      "attack_ratio": 0.0,
+      "attack_quality": 0.0,
+      "attack_coverage": 0.0,
+      "attack_attempts": [],
+      "attack_revs": 0,
+      "avg_time": null,
+      "time_per_line": null,
+      "speed_quality": 0.0,
+      "score": 0.0,
+      "defense_points": 0,
+      "total_points": 0
+    },
+    {
+      "team": "4",
+      "order": 3,
+      "defense": {
+        "passed": 0,
+        "total": 0,
+        "ratio": 0.0,
+        "held": false
+      },
+      "defense_quality": 0.0,
+      "defense_coverage": 0.0,
+      "defense_passed": 0,
+      "defense_total": 0,
+      "defense_attempts": [],
+      "solution_rev": 0,
+      "attack_points": 0,
+      "attack_total": 0,
+      "attack_ratio": 0.0,
+      "attack_quality": 0.0,
+      "attack_coverage": 0.0,
+      "attack_attempts": [],
+      "attack_revs": 0,
+      "avg_time": null,
+      "time_per_line": null,
+      "speed_quality": 0.0,
+      "score": 0.0,
+      "defense_points": 0,
+      "total_points": 0
+    },
+    {
+      "team": "5",
+      "order": 4,
+      "defense": {
+        "passed": 0,
+        "total": 0,
+        "ratio": 0.0,
+        "held": false
+      },
+      "defense_quality": 0.0,
+      "defense_coverage": 0.0,
+      "defense_passed": 0,
+      "defense_total": 0,
+      "defense_attempts": [],
+      "solution_rev": 0,
+      "attack_points": 0,
+      "attack_total": 0,
+      "attack_ratio": 0.0,
+      "attack_quality": 0.0,
+      "attack_coverage": 0.0,
+      "attack_attempts": [],
+      "attack_revs": 0,
+      "avg_time": null,
+      "time_per_line": null,
+      "speed_quality": 0.0,
+      "score": 0.0,
+      "defense_points": 0,
+      "total_points": 0
+    }
+  ],
+  "winner": null,
+  "scoring": {
+    "defense_weight": 50,
+    "attack_weight": 30,
+    "speed_weight": 20
+  }
 }
